@@ -24,10 +24,12 @@ parser.add_argument('-t', '--tors', nargs = 4, type = int, action='append', help
 parser.add_argument('-dg', '--digits',type = int,  default = 4, help = 'Number of decimal points')
 args = parser.parse_args()
 
-dist = args.dist
-bend = args.bend
-tors = args.tors
 files = args.filename
+
+if files is None:
+    parser.print_help()
+    sys.exit()
+
 file_type = args.filetype
 digits = args.digits # output digits
 
