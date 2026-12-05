@@ -2,7 +2,7 @@
 # Create a new distribution version
 
 # TODO before:
-#   - Check version number in theo_header.py and doc/source/conf.py
+#   - Check version number in matilda_header.py and doc/source/conf.py
 #   - git tag set by this script
 
 echo "Syntax: make_distrib.bash [Version]"
